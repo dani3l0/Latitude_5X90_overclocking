@@ -1,0 +1,15 @@
+Type: File
+Subtype: PEI module
+Base: 6FECC0h
+Header address: FFE8ECC0h
+Data address: FFE8ECD8h
+Offset: 3ECC0h
+Full size: C52h (3154)
+Header size: 18h (24)
+Body size: C3Ah (3130)
+File GUID: B1E9E2CA-B078-4070-BCCD-87449AC7D2A6
+Type: 06h
+Attributes: 00h
+State: F8h
+Header checksum: 51h, valid
+Data checksum: AAh, valid

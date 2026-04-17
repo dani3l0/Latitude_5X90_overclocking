@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Raw
+Base: 7B09BCh
+Header address: FFF409BCh
+Data address: FFF409C0h
+Offset: 4074h
+Full size: 59h (89)
+Header size: 4h (4)
+Body size: 55h (85)
+Type: 19h

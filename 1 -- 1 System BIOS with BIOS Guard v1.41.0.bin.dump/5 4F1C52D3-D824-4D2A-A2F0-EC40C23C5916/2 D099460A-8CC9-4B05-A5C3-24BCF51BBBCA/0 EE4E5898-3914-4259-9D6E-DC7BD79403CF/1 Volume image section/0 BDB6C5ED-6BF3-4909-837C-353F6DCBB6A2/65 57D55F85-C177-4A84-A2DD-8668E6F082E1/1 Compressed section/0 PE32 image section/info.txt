@@ -1,0 +1,17 @@
+Type: Section
+Subtype: PE32 image
+Offset: 9h
+Full size: 9064h (36964)
+Header size: 4h (4)
+Body size: 9060h (36960)
+Type: 10h
+DOS signature: 5A4Dh
+PE signature: 00004550h
+Machine type: x86-64
+Number of sections: 4
+Characteristics: 2022h
+Optional header signature: 020Bh
+Subsystem: 000Bh
+Address of entry point: A80h
+Base of code: 280h
+Image base: 0h

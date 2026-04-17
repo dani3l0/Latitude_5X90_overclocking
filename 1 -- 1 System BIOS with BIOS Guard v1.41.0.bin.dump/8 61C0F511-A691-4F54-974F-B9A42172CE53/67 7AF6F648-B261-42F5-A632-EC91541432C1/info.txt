@@ -1,0 +1,15 @@
+Type: File
+Subtype: Raw
+Base: 8603A0h
+Header address: FFFF03A0h
+Data address: FFFF03B8h
+Offset: F03A0h
+Full size: 79DCh (31196)
+Header size: 18h (24)
+Body size: 79C4h (31172)
+File GUID: 7AF6F648-B261-42F5-A632-EC91541432C1
+Type: 01h
+Attributes: 00h
+State: F8h
+Header checksum: 02h, valid
+Data checksum: AAh, valid

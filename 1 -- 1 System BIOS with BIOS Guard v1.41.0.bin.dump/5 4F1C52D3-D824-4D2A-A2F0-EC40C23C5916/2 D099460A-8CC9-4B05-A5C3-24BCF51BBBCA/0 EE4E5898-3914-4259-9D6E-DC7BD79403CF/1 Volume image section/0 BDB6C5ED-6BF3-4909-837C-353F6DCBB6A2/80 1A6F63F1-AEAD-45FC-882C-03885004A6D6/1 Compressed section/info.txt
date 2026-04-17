@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 9Ch
+Full size: 4F04h (20228)
+Header size: 9h (9)
+Body size: 4EFBh (20219)
+Type: 01h
+Compression type: 00h
+Decompressed size: 4EFBh (20219)
+Compression algorithm: None

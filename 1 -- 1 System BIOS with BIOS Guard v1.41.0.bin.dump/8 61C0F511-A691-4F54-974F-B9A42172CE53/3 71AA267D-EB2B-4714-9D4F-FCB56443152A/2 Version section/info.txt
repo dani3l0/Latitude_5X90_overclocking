@@ -1,0 +1,12 @@
+Type: Section
+Subtype: Version
+Base: 775DBCh
+Header address: FFF05DBCh
+Data address: FFF05DC2h
+Offset: B54h
+Full size: Eh (14)
+Header size: 6h (6)
+Body size: 8h (8)
+Type: 14h
+Build number: 0
+Version string: 1.0

@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2B600h
+Full size: A33h (2611)
+Header size: 4h (4)
+Body size: A2Fh (2607)
+Type: 19h

@@ -1,0 +1,17 @@
+Type: Section
+Subtype: PE32 image
+Offset: 9h
+Full size: C6A4h (50852)
+Header size: 4h (4)
+Body size: C6A0h (50848)
+Type: 10h
+DOS signature: 5A4Dh
+PE signature: 00004550h
+Machine type: x86-64
+Number of sections: 5
+Characteristics: 2022h
+Optional header signature: 020Bh
+Subsystem: 000Bh
+Address of entry point: 5540h
+Base of code: 2A0h
+Image base: 0h

@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 29910h
+Full size: DC7h (3527)
+Header size: 4h (4)
+Body size: DC3h (3523)
+Type: 19h

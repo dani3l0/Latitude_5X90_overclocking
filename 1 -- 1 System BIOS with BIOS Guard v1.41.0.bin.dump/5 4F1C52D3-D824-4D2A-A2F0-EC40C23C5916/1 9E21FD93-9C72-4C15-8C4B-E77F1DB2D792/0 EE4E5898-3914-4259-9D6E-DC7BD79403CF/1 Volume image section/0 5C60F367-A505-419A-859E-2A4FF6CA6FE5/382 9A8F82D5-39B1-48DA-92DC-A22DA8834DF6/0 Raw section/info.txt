@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 18h
+Full size: 4Ah (74)
+Header size: 4h (4)
+Body size: 46h (70)
+Type: 19h

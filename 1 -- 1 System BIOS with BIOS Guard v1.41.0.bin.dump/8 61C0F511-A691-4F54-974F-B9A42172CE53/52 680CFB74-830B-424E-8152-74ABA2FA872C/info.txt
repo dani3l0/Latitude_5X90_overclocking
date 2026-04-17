@@ -1,0 +1,15 @@
+Type: File
+Subtype: PEI module
+Base: 84F160h
+Header address: FFFDF160h
+Data address: FFFDF178h
+Offset: DF160h
+Full size: 5A6h (1446)
+Header size: 18h (24)
+Body size: 58Eh (1422)
+File GUID: 680CFB74-830B-424E-8152-74ABA2FA872C
+Type: 06h
+Attributes: 00h
+State: F8h
+Header checksum: 0Dh, valid
+Data checksum: AAh, valid

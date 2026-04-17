@@ -1,0 +1,10 @@
+Type: NVAR entry
+Subtype: Full
+Text: MeSetupStorage
+Offset: 15FAh
+Full size: 24h (36)
+Header size: 1Ah (26)
+Body size: Ah (10)
+Variable GUID: 5432122D-D034-49D2-A6DE-65A829EB4C74
+GUID index: 4
+Attributes: 83h (Runtime, AsciiName, Valid)

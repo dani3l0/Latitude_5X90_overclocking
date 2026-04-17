@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2120h
+Full size: 8A7h (2215)
+Header size: 4h (4)
+Body size: 8A3h (2211)
+Type: 19h

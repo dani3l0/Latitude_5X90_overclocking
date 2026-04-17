@@ -1,0 +1,15 @@
+Type: File
+Subtype: Freeform
+Base: 111078h
+Header address: FF8A1078h
+Data address: FF8A1090h
+Offset: 78h
+Full size: 5F42h (24386)
+Header size: 18h (24)
+Body size: 5F2Ah (24362)
+File GUID: EB3001D5-F827-4938-95E2-5C8F644B966F
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: B6h, valid
+Data checksum: AAh, valid

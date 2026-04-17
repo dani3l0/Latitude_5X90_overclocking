@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Raw
+Base: 8519DCh
+Header address: FFFE19DCh
+Data address: FFFE19E0h
+Offset: B64h
+Full size: 59h (89)
+Header size: 4h (4)
+Body size: 55h (85)
+Type: 19h

@@ -1,0 +1,16 @@
+Type: Section
+Subtype: GUID defined
+Base: 71D3E4h
+Header address: FFEAD3E4h
+Data address: FFEAD3FCh
+Offset: 54h
+Full size: 59C8h (22984)
+Header size: 18h (24)
+Body size: 59B0h (22960)
+Section GUID: EE4E5898-3914-4259-9D6E-DC7BD79403CF
+Type: 02h
+Attributes: 0001h
+Compression algorithm: LZMA
+Decompressed size: FEF2h (65266)
+LZMA dictionary size: 1000000h
+

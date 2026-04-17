@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: EB110h
+Full size: 322Ah (12842)
+Header size: 18h (24)
+Body size: 3212h (12818)
+File GUID: FB142B99-DF57-46CB-BC69-0BF858A734F9
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 2Fh, valid
+Data checksum: AAh, valid

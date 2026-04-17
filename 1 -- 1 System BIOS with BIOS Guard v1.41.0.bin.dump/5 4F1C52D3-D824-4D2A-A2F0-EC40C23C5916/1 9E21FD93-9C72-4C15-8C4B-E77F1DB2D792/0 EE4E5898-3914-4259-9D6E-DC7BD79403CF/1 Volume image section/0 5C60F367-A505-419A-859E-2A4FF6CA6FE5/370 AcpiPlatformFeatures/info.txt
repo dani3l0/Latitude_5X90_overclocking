@@ -1,0 +1,13 @@
+Type: File
+Subtype: DXE driver
+Text: AcpiPlatformFeatures
+Offset: 89E908h
+Full size: 6456h (25686)
+Header size: 18h (24)
+Body size: 643Eh (25662)
+File GUID: 07709C98-414A-4039-B7D0-29C21F105E92
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: FFh, valid
+Data checksum: AAh, valid

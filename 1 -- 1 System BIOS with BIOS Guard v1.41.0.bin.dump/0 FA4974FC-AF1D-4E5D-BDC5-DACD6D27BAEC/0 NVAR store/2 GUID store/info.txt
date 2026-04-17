@@ -1,0 +1,8 @@
+Type: NVAR GUID store
+Subtype: 
+Base: 5FFF0h
+Address: FF7EFFF0h
+Offset: 5FF78h
+Full size: 10h (16)
+Body size: 10h (16)
+GUIDs in store: 1

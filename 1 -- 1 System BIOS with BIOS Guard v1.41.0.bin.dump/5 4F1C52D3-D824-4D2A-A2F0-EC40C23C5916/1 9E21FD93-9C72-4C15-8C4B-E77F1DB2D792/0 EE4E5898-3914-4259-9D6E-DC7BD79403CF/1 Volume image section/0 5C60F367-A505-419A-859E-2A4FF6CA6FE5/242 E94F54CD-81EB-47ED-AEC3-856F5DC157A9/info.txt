@@ -1,0 +1,12 @@
+Type: File
+Subtype: SMM core
+Offset: 57D820h
+Full size: 6A2Ah (27178)
+Header size: 18h (24)
+Body size: 6A12h (27154)
+File GUID: E94F54CD-81EB-47ED-AEC3-856F5DC157A9
+Type: 0Dh
+Attributes: 00h
+State: F8h
+Header checksum: E3h, valid
+Data checksum: AAh, valid

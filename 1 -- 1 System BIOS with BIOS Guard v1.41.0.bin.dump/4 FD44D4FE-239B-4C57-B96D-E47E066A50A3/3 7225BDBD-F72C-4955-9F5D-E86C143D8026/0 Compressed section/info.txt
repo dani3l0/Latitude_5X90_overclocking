@@ -1,0 +1,13 @@
+Type: Section
+Subtype: Compressed
+Base: 117A38h
+Header address: FF8A7A38h
+Data address: FF8A7A41h
+Offset: 18h
+Full size: 62Ch (1580)
+Header size: 9h (9)
+Body size: 623h (1571)
+Type: 01h
+Compression type: 01h
+Decompressed size: 36E2h (14050)
+Compression algorithm: EFI 1.1

@@ -1,0 +1,8 @@
+Type: Free space
+Subtype: 
+Base: 187Eh
+Address: FF79187Eh
+Offset: 1806h
+Full size: 5E772h (386930)
+Body size: 5E772h (386930)
+

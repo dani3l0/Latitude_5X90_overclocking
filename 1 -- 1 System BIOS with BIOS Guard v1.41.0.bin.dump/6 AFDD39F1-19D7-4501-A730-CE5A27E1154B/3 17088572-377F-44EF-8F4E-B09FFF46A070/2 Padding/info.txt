@@ -1,0 +1,8 @@
+Type: Padding
+Subtype: Non-empty
+Base: 623EB0h
+Address: FFDB3EB0h
+Offset: 33C18h
+Full size: 2010h (8208)
+Body size: 2010h (8208)
+

@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 18h
+Full size: EF6h (3830)
+Header size: 4h (4)
+Body size: EF2h (3826)
+Type: 19h

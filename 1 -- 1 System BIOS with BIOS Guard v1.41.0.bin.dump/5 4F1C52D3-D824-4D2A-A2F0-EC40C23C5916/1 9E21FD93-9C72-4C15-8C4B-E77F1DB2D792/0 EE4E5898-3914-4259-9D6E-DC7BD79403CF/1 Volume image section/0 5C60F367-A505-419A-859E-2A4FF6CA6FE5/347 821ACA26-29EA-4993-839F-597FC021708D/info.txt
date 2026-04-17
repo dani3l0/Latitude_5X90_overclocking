@@ -1,0 +1,12 @@
+Type: File
+Subtype: Application
+Offset: 7E1FC0h
+Full size: 2343Eh (144446)
+Header size: 18h (24)
+Body size: 23426h (144422)
+File GUID: 821ACA26-29EA-4993-839F-597FC021708D
+Type: 09h
+Attributes: 00h
+State: F8h
+Header checksum: 30h, valid
+Data checksum: AAh, valid

@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 135Ch
+Full size: 8FDh (2301)
+Header size: 4h (4)
+Body size: 8F9h (2297)
+Type: 19h

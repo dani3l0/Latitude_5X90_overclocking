@@ -1,0 +1,8 @@
+Type: Padding
+Subtype: Empty (FFh)
+Base: D1000h
+Address: FF861000h
+Offset: D1000h
+Full size: 40000h (262144)
+Body size: 40000h (262144)
+

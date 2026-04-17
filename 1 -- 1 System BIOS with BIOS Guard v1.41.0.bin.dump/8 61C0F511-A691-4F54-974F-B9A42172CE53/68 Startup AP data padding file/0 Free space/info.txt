@@ -1,0 +1,8 @@
+Type: Free space
+Subtype: 
+Base: 867D98h
+Address: FFFF7D98h
+Offset: 18h
+Full size: 3268h (12904)
+Body size: 3268h (12904)
+

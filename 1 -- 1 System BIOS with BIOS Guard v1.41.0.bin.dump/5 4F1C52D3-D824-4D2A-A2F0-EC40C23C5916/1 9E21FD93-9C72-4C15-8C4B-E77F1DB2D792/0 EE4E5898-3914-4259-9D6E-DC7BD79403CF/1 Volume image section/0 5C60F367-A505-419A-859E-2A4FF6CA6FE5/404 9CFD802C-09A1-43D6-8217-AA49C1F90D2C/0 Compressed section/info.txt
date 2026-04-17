@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 18h
+Full size: B2C4h (45764)
+Header size: 9h (9)
+Body size: B2BBh (45755)
+Type: 01h
+Compression type: 01h
+Decompressed size: 1A564h (107876)
+Compression algorithm: EFI 1.1

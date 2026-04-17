@@ -1,0 +1,15 @@
+Type: File
+Subtype: Raw
+Base: 625FE8h
+Header address: FFDB5FE8h
+Data address: FFDB6000h
+Offset: 35FE8h
+Full size: 2C7D8h (182232)
+Header size: 18h (24)
+Body size: 2C7C0h (182208)
+File GUID: 2D27C618-7DCD-41F5-BB10-21166BE7E143
+Type: 01h
+Attributes: 28h
+State: F8h
+Header checksum: 0Ch, valid
+Data checksum: AAh, valid

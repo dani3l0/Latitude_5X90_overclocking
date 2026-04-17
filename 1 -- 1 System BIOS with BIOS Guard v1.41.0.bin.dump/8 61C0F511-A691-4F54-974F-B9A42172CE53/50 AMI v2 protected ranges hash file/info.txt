@@ -1,0 +1,16 @@
+Type: File
+Subtype: Freeform
+Text: AMI v2 protected ranges hash file
+Base: 84F080h
+Header address: FFFDF080h
+Data address: FFFDF098h
+Offset: DF080h
+Full size: 6Ch (108)
+Header size: 18h (24)
+Body size: 54h (84)
+File GUID: CBC91F44-A4BC-4A5B-8696-703451D0B053
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: B2h, valid
+Data checksum: AAh, valid

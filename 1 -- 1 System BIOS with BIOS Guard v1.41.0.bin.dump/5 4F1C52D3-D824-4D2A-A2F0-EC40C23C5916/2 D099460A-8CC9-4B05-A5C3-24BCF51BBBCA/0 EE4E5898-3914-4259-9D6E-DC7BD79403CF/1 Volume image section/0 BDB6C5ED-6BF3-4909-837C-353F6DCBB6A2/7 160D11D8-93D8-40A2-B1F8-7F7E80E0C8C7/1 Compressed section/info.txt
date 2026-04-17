@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: ACh
+Full size: 9E9Dh (40605)
+Header size: 9h (9)
+Body size: 9E94h (40596)
+Type: 01h
+Compression type: 00h
+Decompressed size: 9E94h (40596)
+Compression algorithm: None

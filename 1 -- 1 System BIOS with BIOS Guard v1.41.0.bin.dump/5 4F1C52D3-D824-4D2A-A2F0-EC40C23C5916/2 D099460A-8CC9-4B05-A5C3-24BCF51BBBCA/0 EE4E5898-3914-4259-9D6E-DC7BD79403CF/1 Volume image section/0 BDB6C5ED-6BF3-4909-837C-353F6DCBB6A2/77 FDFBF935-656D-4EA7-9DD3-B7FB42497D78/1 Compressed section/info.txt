@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: C0h
+Full size: 3264h (12900)
+Header size: 9h (9)
+Body size: 325Bh (12891)
+Type: 01h
+Compression type: 00h
+Decompressed size: 325Bh (12891)
+Compression algorithm: None

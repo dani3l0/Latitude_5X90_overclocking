@@ -1,0 +1,12 @@
+Type: File
+Subtype: Raw
+Offset: A3D040h
+Full size: 10018h (65560)
+Header size: 18h (24)
+Body size: 10000h (65536)
+File GUID: 8A8CB3DE-C968-4A35-9B5D-71A2330296FD
+Type: 01h
+Attributes: 00h
+State: F8h
+Header checksum: BCh, valid
+Data checksum: AAh, valid

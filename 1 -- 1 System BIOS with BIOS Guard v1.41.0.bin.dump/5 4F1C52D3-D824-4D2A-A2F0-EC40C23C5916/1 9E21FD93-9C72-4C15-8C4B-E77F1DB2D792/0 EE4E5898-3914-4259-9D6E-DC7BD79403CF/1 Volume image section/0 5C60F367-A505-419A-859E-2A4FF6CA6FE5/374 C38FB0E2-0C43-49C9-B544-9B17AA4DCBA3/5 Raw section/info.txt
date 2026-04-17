@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2060h
+Full size: BEh (190)
+Header size: 4h (4)
+Body size: BAh (186)
+Type: 19h

@@ -1,0 +1,11 @@
+Type: Section
+Subtype: Freeform subtype GUID
+Base: 7ED018h
+Header address: FFF7D018h
+Data address: FFF7D02Ch
+Offset: 18h
+Full size: 9Ch (156)
+Header size: 14h (20)
+Body size: 88h (136)
+Type: 18h
+Subtype GUID: 2EBE0275-6458-4AF9-91ED-D3F4EDB100AA

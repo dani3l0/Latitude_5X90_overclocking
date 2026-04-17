@@ -1,0 +1,13 @@
+Type: NVAR entry
+Subtype: Full
+Text: DellBrightnessValue
+Base: 1771h
+Header address: FF791771h
+Data address: FF791790h
+Offset: 16E1h
+Full size: 21h (33)
+Header size: 1Fh (31)
+Body size: 2h (2)
+Variable GUID: EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9
+GUID index: 0
+Attributes: 83h (Runtime, AsciiName, Valid)

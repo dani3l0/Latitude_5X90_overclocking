@@ -1,0 +1,8 @@
+Type: Section
+Subtype: Freeform subtype GUID
+Offset: 18h
+Full size: 8E14h (36372)
+Header size: 14h (20)
+Body size: 8E00h (36352)
+Type: 18h
+Subtype GUID: 132A3464-92C2-40BA-9D88-B8BD5572CD57

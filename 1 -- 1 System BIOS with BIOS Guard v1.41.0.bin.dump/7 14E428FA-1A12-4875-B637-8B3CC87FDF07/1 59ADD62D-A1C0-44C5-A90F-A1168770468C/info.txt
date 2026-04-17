@@ -1,0 +1,15 @@
+Type: File
+Subtype: PEI module
+Base: 6C1080h
+Header address: FFE51080h
+Data address: FFE51098h
+Offset: 1080h
+Full size: 136E6h (79590)
+Header size: 18h (24)
+Body size: 136CEh (79566)
+File GUID: 59ADD62D-A1C0-44C5-A90F-A1168770468C
+Type: 06h
+Attributes: 00h
+State: F8h
+Header checksum: 32h, valid
+Data checksum: AAh, valid

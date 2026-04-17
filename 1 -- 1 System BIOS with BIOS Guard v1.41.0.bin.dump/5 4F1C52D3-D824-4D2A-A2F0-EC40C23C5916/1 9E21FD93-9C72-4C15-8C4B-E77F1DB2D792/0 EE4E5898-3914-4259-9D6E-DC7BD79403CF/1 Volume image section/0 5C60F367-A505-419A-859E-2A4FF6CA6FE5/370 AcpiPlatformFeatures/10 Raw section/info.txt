@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 5EF4h
+Full size: 522h (1314)
+Header size: 4h (4)
+Body size: 51Eh (1310)
+Type: 19h

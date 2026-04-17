@@ -1,0 +1,13 @@
+Type: File
+Subtype: Freeform
+Text: AMITSESetupData
+Offset: 9BC140h
+Full size: C62Ah (50730)
+Header size: 18h (24)
+Body size: C612h (50706)
+File GUID: FE612B72-203C-47B1-8560-A66D946EB371
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: A0h, valid
+Data checksum: AAh, valid

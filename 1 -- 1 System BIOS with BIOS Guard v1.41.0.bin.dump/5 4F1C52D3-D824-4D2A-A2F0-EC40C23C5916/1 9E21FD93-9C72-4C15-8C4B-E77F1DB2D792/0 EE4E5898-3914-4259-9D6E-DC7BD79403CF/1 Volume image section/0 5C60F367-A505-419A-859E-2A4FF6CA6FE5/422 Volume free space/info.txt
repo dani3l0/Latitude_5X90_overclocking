@@ -1,0 +1,6 @@
+Type: Free space
+Subtype: 
+Offset: AB0F08h
+Full size: F8h (248)
+Body size: F8h (248)
+

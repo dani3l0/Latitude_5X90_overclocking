@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 9h
+Full size: 1F4Eh (8014)
+Header size: 4h (4)
+Body size: 1F4Ah (8010)
+Type: 19h

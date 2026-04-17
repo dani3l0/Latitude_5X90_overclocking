@@ -1,0 +1,12 @@
+Type: Section
+Subtype: Version
+Base: 7D3A3Ch
+Header address: FFF63A3Ch
+Data address: FFF63A42h
+Offset: 1824h
+Full size: Eh (14)
+Header size: 6h (6)
+Body size: 8h (8)
+Type: 14h
+Build number: 0
+Version string: 1.0

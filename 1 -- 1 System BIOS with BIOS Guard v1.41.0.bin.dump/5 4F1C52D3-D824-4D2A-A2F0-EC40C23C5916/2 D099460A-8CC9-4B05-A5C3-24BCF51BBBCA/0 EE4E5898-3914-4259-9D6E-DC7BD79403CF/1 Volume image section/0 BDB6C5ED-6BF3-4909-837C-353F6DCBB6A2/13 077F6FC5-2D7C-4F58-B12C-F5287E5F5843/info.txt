@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: AD450h
+Full size: 1944h (6468)
+Header size: 18h (24)
+Body size: 192Ch (6444)
+File GUID: 077F6FC5-2D7C-4F58-B12C-F5287E5F5843
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 20h, valid
+Data checksum: AAh, valid

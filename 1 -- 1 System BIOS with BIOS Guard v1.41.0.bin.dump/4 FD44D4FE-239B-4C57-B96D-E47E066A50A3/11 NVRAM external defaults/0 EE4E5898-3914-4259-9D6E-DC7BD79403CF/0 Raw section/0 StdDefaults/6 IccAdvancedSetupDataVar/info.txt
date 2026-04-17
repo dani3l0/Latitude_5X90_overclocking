@@ -1,0 +1,10 @@
+Type: NVAR entry
+Subtype: Full
+Text: IccAdvancedSetupDataVar
+Offset: 161Eh
+Full size: 33h (51)
+Header size: 23h (35)
+Body size: 10h (16)
+Variable GUID: 64192DCA-D034-49D2-A6DE-65A829EB4C74
+GUID index: 5
+Attributes: 83h (Runtime, AsciiName, Valid)

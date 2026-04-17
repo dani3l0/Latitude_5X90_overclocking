@@ -1,0 +1,22 @@
+Type: File
+Subtype: SEC core
+Text: Volume Top File
+Base: 86C4F8h
+Header address: FFFFC4F8h
+Data address: FFFFC510h
+Offset: FC4F8h
+Full size: 3B08h (15112)
+Header size: 18h (24)
+Body size: 3AF0h (15088)
+File GUID: 1BA0062E-C779-4582-8566-336AE8F78F09
+Type: 03h
+Attributes: 0Ch
+State: F8h
+Header checksum: B9h, valid
+Data checksum: AAh, valid
+AP entry vector: BF 50 41 EB 1D 00 00 00
+Reset vector: 90 90 E9 63 F4 00 00 00
+PEI core entry point: FFF5D6E4h
+AP startup segment: 000000FBh
+BootFV base address: FFF00000h
+

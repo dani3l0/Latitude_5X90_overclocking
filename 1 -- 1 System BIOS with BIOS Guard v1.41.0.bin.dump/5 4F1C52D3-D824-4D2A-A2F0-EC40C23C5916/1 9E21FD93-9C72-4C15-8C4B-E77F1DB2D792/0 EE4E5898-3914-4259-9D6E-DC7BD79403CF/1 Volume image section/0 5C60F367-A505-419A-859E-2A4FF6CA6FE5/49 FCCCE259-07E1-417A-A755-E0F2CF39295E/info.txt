@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: BB940h
+Full size: 7C66h (31846)
+Header size: 18h (24)
+Body size: 7C4Eh (31822)
+File GUID: FCCCE259-07E1-417A-A755-E0F2CF39295E
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 14h, valid
+Data checksum: AAh, valid

@@ -1,0 +1,13 @@
+Type: Intel microcode
+Subtype: 
+Base: 609EB0h
+Address: FFD99EB0h
+Offset: 19C18h
+Full size: 1A000h (106496)
+Body size: 1A000h (106496)
+Date: 01.02.2024
+CPU signature: 000806E9h
+Revision: 000000F6h
+Minimal update revision: 000000EAh
+CPU platform Id: 000000C0h
+Checksum: 86B37C01h, valid

@@ -1,0 +1,13 @@
+Type: Section
+Subtype: Compressed
+Base: 111090h
+Header address: FF8A1090h
+Data address: FF8A1099h
+Offset: 18h
+Full size: 5F2Ah (24362)
+Header size: 9h (9)
+Body size: 5F21h (24353)
+Type: 01h
+Compression type: 01h
+Decompressed size: 95A33Ah (9806650)
+Compression algorithm: EFI 1.1

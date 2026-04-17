@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: 9D9C8h
+Full size: 1506h (5382)
+Header size: 18h (24)
+Body size: 14EEh (5358)
+File GUID: D22C15F5-818B-4940-90EB-ABB377255643
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 33h, valid
+Data checksum: AAh, valid

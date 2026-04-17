@@ -1,0 +1,15 @@
+Type: File
+Subtype: Pad
+Base: 625EC0h
+Header address: FFDB5EC0h
+Data address: FFDB5ED8h
+Offset: 35EC0h
+Full size: 128h (296)
+Header size: 18h (24)
+Body size: 110h (272)
+File GUID: FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
+Type: F0h
+Attributes: 00h
+State: F8h
+Header checksum: F7h, valid
+Data checksum: AAh, valid

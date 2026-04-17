@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Volume image
+Offset: 24h
+Full size: 50F004h (5304324)
+Header size: 4h (4)
+Body size: 50F000h (5304320)
+Type: 17h

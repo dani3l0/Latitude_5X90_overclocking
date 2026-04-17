@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 9h
+Full size: 2F1Ch (12060)
+Header size: 4h (4)
+Body size: 2F18h (12056)
+Type: 19h

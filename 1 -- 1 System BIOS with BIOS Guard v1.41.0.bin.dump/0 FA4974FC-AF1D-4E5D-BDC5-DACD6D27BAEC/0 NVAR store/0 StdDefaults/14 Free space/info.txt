@@ -1,0 +1,8 @@
+Type: Free space
+Subtype: 
+Base: 17CEh
+Address: FF7917CEh
+Offset: 173Eh
+Full size: 10h (16)
+Body size: 10h (16)
+

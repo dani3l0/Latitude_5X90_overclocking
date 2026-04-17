@@ -1,0 +1,8 @@
+Type: Free space
+Subtype: 
+Base: 8565C6h
+Address: FFFE65C6h
+Offset: 173Eh
+Full size: 10h (16)
+Body size: 10h (16)
+

@@ -1,0 +1,12 @@
+Type: Section
+Subtype: DXE dependency
+Offset: 18h
+Full size: 28h (40)
+Header size: 4h (4)
+Body size: 24h (36)
+Type: 13h
+Parsed expression:
+PUSH F2FEFF56-A85B-4489-9099-2D54411DFC6D
+PUSH 773779CA-2AE8-4073-8BC5-43376A61BFD5
+AND
+END

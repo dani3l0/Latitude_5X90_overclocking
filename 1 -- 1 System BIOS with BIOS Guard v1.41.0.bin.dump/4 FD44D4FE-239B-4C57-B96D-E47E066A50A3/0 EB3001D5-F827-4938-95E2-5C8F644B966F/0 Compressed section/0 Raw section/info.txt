@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 9h
+Full size: 95A33Ah (9806650)
+Header size: 4h (4)
+Body size: 95A336h (9806646)
+Type: 19h

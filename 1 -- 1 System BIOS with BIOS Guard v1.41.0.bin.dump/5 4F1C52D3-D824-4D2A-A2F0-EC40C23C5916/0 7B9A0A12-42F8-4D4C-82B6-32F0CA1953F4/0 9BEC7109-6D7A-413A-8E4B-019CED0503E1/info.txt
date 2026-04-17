@@ -1,0 +1,11 @@
+Type: Section
+Subtype: Freeform subtype GUID
+Base: 121090h
+Header address: FF8B1090h
+Data address: FF8B10A4h
+Offset: 18h
+Full size: 89E0h (35296)
+Header size: 14h (20)
+Body size: 89CCh (35276)
+Type: 18h
+Subtype GUID: 9BEC7109-6D7A-413A-8E4B-019CED0503E1

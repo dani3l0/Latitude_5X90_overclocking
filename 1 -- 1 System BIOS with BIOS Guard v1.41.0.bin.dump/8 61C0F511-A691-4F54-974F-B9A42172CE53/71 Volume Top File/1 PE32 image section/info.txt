@@ -1,0 +1,20 @@
+Type: Section
+Subtype: PE32 image
+Base: 86C514h
+Header address: FFFFC514h
+Data address: FFFFC518h
+Offset: 1Ch
+Full size: 3AA4h (15012)
+Header size: 4h (4)
+Body size: 3AA0h (15008)
+Type: 10h
+DOS signature: 5A4Dh
+PE signature: 00004550h
+Machine type: x86
+Number of sections: 5
+Characteristics: 2103h
+Optional header signature: 010Bh
+Subsystem: 000Bh
+Address of entry point: 2F40h
+Base of code: 280h
+Image base: FFFFC518h

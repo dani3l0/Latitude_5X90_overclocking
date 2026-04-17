@@ -1,0 +1,15 @@
+Type: File
+Subtype: PEI core
+Base: 7CD488h
+Header address: FFF5D488h
+Data address: FFF5D4A0h
+Offset: 5D488h
+Full size: 4D8Ah (19850)
+Header size: 18h (24)
+Body size: 4D72h (19826)
+File GUID: 52C05B14-0B98-496C-BC3B-04B50211D680
+Type: 04h
+Attributes: 00h
+State: F8h
+Header checksum: 33h, valid
+Data checksum: AAh, valid

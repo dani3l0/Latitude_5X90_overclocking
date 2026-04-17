@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 54h
+Full size: FC4h (4036)
+Header size: 9h (9)
+Body size: FBBh (4027)
+Type: 01h
+Compression type: 00h
+Decompressed size: FBBh (4027)
+Compression algorithm: None

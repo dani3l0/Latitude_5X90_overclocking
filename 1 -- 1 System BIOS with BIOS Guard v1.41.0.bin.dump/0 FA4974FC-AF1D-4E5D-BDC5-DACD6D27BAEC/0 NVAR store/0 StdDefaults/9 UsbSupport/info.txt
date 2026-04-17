@@ -1,0 +1,13 @@
+Type: NVAR entry
+Subtype: Full
+Text: UsbSupport
+Base: 1724h
+Header address: FF791724h
+Data address: FF79173Ah
+Offset: 1694h
+Full size: 37h (55)
+Header size: 16h (22)
+Body size: 21h (33)
+Variable GUID: EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9
+GUID index: 0
+Attributes: 83h (Runtime, AsciiName, Valid)

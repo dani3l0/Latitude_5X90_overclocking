@@ -1,0 +1,15 @@
+Type: File
+Subtype: Raw
+Base: 8566E8h
+Header address: FFFE66E8h
+Data address: FFFE6700h
+Offset: E66E8h
+Full size: 1018h (4120)
+Header size: 18h (24)
+Body size: 1000h (4096)
+File GUID: C30FFF4A-10C6-4C0F-A454-FD319BAF6CE6
+Type: 01h
+Attributes: 10h
+State: F8h
+Header checksum: B9h, valid
+Data checksum: AAh, valid

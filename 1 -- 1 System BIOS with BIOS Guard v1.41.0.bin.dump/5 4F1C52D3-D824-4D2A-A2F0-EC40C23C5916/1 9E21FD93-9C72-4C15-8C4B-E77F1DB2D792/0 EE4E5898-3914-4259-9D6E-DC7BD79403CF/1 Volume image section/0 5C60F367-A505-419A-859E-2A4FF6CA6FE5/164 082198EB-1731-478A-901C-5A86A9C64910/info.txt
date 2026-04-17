@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: 40C610h
+Full size: 1A42h (6722)
+Header size: 18h (24)
+Body size: 1A2Ah (6698)
+File GUID: 082198EB-1731-478A-901C-5A86A9C64910
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 84h, valid
+Data checksum: AAh, valid

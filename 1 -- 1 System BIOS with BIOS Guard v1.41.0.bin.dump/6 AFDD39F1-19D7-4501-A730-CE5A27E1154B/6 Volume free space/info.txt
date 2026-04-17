@@ -1,0 +1,8 @@
+Type: Free space
+Subtype: 
+Base: 6527C0h
+Address: FFDE27C0h
+Offset: 627C0h
+Full size: 6D840h (448576)
+Body size: 6D840h (448576)
+

@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2CA34h
+Full size: 902h (2306)
+Header size: 4h (4)
+Body size: 8FEh (2302)
+Type: 19h

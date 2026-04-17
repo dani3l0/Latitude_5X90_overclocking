@@ -1,0 +1,9 @@
+Type: Section
+Subtype: Raw
+Offset: 18h
+Full size: 14h (20)
+Header size: 4h (4)
+Body size: 10h (16)
+Type: 19h
+File list:
+293A571A-3308-443F-9F36-39DCFDBF3B83

@@ -1,0 +1,13 @@
+Type: NVAR entry
+Subtype: Full
+Text: SecureBootSetup
+Base: 8564FAh
+Header address: FFFE64FAh
+Data address: FFFE6515h
+Offset: 1672h
+Full size: 22h (34)
+Header size: 1Bh (27)
+Body size: 7h (7)
+Variable GUID: 7B59104A-C00D-4158-87FF-F04D6396A915
+GUID index: 7
+Attributes: 83h (Runtime, AsciiName, Valid)

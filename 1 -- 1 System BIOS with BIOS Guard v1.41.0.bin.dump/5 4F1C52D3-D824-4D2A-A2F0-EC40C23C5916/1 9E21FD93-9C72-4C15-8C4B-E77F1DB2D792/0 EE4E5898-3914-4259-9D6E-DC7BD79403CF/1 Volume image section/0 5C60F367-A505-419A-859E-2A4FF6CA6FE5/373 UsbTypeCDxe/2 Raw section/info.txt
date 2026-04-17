@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 128Ch
+Full size: 7E1h (2017)
+Header size: 4h (4)
+Body size: 7DDh (2013)
+Type: 19h

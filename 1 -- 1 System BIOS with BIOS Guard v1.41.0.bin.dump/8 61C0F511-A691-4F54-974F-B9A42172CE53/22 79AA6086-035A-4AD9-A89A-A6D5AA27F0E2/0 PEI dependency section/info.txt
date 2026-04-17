@@ -1,0 +1,17 @@
+Type: Section
+Subtype: PEI dependency
+Base: 7D5138h
+Header address: FFF65138h
+Data address: FFF6513Ch
+Offset: 18h
+Full size: 3Ah (58)
+Header size: 4h (4)
+Body size: 36h (54)
+Type: 1Bh
+Parsed expression:
+PUSH E6AF1F7B-FC3F-46DA-A828-A3B457A44282
+PUSH 057A449A-1FDC-4C06-BFC9-F53F6A99BB92
+PUSH 01F34D25-4DE2-23AD-3FF3-36353FF323F1
+AND
+AND
+END

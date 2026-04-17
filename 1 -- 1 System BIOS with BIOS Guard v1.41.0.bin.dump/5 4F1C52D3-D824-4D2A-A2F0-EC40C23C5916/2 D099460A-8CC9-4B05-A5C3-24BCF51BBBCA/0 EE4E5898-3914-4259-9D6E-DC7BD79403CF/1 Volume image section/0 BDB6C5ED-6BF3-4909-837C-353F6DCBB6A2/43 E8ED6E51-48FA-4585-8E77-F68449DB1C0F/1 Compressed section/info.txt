@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 30h
+Full size: A44h (2628)
+Header size: 9h (9)
+Body size: A3Bh (2619)
+Type: 01h
+Compression type: 00h
+Decompressed size: A3Bh (2619)
+Compression algorithm: None

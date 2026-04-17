@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2114h
+Full size: 2Ch (44)
+Header size: 4h (4)
+Body size: 28h (40)
+Type: 19h

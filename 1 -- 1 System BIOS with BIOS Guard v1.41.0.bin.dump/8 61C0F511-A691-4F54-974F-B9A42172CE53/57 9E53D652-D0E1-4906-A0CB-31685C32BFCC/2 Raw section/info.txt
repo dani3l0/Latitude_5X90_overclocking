@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Raw
+Base: 85235Ch
+Header address: FFFE235Ch
+Data address: FFFE2360h
+Offset: 924h
+Full size: 59h (89)
+Header size: 4h (4)
+Body size: 55h (85)
+Type: 19h

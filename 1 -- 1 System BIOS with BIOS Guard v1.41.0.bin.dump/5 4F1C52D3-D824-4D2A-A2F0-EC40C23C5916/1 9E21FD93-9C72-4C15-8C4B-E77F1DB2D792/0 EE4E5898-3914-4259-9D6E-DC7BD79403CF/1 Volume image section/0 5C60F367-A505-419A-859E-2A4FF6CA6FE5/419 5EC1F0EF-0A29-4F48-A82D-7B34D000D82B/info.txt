@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: A96C00h
+Full size: 3747h (14151)
+Header size: 18h (24)
+Body size: 372Fh (14127)
+File GUID: 5EC1F0EF-0A29-4F48-A82D-7B34D000D82B
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: 5Ch, valid
+Data checksum: AAh, valid

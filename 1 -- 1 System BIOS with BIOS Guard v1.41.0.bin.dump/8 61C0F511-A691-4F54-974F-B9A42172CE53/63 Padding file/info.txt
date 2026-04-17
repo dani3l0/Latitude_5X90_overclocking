@@ -1,0 +1,15 @@
+Type: File
+Subtype: Pad
+Base: 857700h
+Header address: FFFE7700h
+Data address: FFFE7718h
+Offset: E7700h
+Full size: 68h (104)
+Header size: 18h (24)
+Body size: 50h (80)
+File GUID: FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF
+Type: F0h
+Attributes: 00h
+State: F8h
+Header checksum: B8h, valid
+Data checksum: AAh, valid

@@ -1,0 +1,15 @@
+Type: File
+Subtype: PEI module
+Base: 7E75F0h
+Header address: FFF775F0h
+Data address: FFF77608h
+Offset: 775F0h
+Full size: 462h (1122)
+Header size: 18h (24)
+Body size: 44Ah (1098)
+File GUID: 91812ACA-332D-4215-B832-45C88FC7DE57
+Type: 06h
+Attributes: 00h
+State: F8h
+Header checksum: 55h, valid
+Data checksum: AAh, valid

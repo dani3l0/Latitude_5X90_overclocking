@@ -1,0 +1,21 @@
+Type: Volume
+Subtype: FFSv2
+Base: 60000h
+Header address: FF7F0000h
+Data address: FF7F0078h
+Offset: 60000h
+Full size: 60000h (393216)
+Header size: 78h (120)
+Body size: 5FF88h (393096)
+ZeroVector:
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+FileSystem GUID: 8C8CE578-8A3D-4F1C-9935-896185C32DD3
+Revision: 2
+Attributes: 0004FEFFh
+Erase polarity: 1
+Checksum: E609h, valid
+NumBlocks: 60h (96), valid
+Length: 1000h (4096), valid
+Extended header size: 14h (20)
+Volume GUID: A7EDEBD8-A8D7-48F8-81FB-837656B82077

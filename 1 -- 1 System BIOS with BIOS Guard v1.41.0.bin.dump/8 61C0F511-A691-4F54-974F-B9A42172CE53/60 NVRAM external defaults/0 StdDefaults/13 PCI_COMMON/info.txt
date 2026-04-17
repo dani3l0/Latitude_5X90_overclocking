@@ -1,0 +1,13 @@
+Type: NVAR entry
+Subtype: Full
+Text: PCI_COMMON
+Base: 8565AAh
+Header address: FFFE65AAh
+Data address: FFFE65C0h
+Offset: 1722h
+Full size: 1Ch (28)
+Header size: 16h (22)
+Body size: 6h (6)
+Variable GUID: ACA9F304-21E2-4852-9875-7FF4881D67A5
+GUID index: 9
+Attributes: 83h (Runtime, AsciiName, Valid)

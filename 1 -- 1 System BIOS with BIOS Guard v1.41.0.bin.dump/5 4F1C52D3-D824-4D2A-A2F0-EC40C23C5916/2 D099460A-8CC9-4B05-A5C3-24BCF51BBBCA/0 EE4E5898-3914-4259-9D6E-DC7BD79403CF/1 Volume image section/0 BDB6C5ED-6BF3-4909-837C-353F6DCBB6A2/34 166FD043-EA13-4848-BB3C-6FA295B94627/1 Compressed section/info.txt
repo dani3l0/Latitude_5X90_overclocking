@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 9Ch
+Full size: 10E68h (69224)
+Header size: 9h (9)
+Body size: 10E5Fh (69215)
+Type: 01h
+Compression type: 00h
+Decompressed size: 10E5Fh (69215)
+Compression algorithm: None

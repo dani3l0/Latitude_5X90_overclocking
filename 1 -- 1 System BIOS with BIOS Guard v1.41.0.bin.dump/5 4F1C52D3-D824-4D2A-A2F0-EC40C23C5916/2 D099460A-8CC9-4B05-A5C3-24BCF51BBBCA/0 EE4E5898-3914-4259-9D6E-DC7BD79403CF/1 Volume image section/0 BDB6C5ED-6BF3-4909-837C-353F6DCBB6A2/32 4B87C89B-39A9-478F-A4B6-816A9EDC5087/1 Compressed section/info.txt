@@ -1,0 +1,10 @@
+Type: Section
+Subtype: Compressed
+Offset: 54h
+Full size: E868h (59496)
+Header size: 9h (9)
+Body size: E85Fh (59487)
+Type: 01h
+Compression type: 00h
+Decompressed size: E85Fh (59487)
+Compression algorithm: None

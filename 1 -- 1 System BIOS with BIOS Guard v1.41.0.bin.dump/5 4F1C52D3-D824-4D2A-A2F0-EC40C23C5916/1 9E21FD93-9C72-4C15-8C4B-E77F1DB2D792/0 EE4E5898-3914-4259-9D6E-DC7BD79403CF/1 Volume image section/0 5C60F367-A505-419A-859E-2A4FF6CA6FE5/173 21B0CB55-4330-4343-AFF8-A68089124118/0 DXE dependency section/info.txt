@@ -1,0 +1,14 @@
+Type: Section
+Subtype: DXE dependency
+Offset: 18h
+Full size: 3Ah (58)
+Header size: 4h (4)
+Body size: 36h (54)
+Type: 13h
+Parsed expression:
+PUSH 669A9747-A65E-4F39-8FD6-9557573BC9DA
+PUSH EF48FFE8-9E24-4EB8-828D-2EC11A9DF8DD
+PUSH 13A3F0F6-264A-3EF0-F2E0-DEC512342F34
+AND
+AND
+END

@@ -1,0 +1,16 @@
+Type: File
+Subtype: Freeform
+Text: PEI apriori file
+Base: 770078h
+Header address: FFF00078h
+Data address: FFF00090h
+Offset: 78h
+Full size: ECh (236)
+Header size: 18h (24)
+Body size: D4h (212)
+File GUID: 1B45CC0A-156A-428A-AF62-49864DA0E6E6
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: F8h, valid
+Data checksum: AAh, valid

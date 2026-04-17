@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: A78h
+Full size: 39Fh (927)
+Header size: 4h (4)
+Body size: 39Bh (923)
+Type: 19h

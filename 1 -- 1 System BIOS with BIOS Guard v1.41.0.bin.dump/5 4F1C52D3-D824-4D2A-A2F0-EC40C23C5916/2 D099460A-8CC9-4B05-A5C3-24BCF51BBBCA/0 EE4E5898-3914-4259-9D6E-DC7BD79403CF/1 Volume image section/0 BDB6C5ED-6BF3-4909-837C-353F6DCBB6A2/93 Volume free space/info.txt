@@ -1,0 +1,6 @@
+Type: Free space
+Subtype: 
+Offset: 50E5E0h
+Full size: A20h (2592)
+Body size: A20h (2592)
+

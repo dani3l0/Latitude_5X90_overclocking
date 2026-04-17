@@ -1,0 +1,12 @@
+Type: File
+Subtype: SMM module
+Offset: 63F1D0h
+Full size: 88F6h (35062)
+Header size: 18h (24)
+Body size: 88DEh (35038)
+File GUID: 8B529353-1FCC-4AC0-A121-90BE9F9CBF7A
+Type: 0Ah
+Attributes: 00h
+State: F8h
+Header checksum: 3Ch, valid
+Data checksum: AAh, valid

@@ -1,0 +1,6 @@
+Type: NVAR GUID store
+Subtype: 
+Offset: 174Eh
+Full size: A0h (160)
+Body size: A0h (160)
+GUIDs in store: 10

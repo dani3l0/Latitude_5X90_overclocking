@@ -1,0 +1,8 @@
+Type: NVAR GUID store
+Subtype: 
+Base: 17DEh
+Address: FF7917DEh
+Offset: 174Eh
+Full size: A0h (160)
+Body size: A0h (160)
+GUIDs in store: 10

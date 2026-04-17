@@ -1,0 +1,8 @@
+Type: Image
+Subtype: UEFI
+Base: 0h
+Address: FF790000h
+Offset: 0h
+Full size: 870000h (8847360)
+Body size: 870000h (8847360)
+

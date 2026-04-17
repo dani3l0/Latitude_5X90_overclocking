@@ -1,0 +1,12 @@
+Type: File
+Subtype: Raw
+Offset: A5E288h
+Full size: B618h (46616)
+Header size: 18h (24)
+Body size: B600h (46592)
+File GUID: F97A9FDD-358E-4063-B1A6-70A6677C2A61
+Type: 01h
+Attributes: 00h
+State: F8h
+Header checksum: 01h, valid
+Data checksum: AAh, valid

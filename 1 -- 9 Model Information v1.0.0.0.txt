@@ -1,0 +1,5 @@
+VendorName=Dell Inc.
+OemString=Model_File
+SystemName=Latitude 5X90
+Version=1.41.0
+Model=0815,0816,0816,0817

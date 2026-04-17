@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 2AED0h
+Full size: 72Eh (1838)
+Header size: 4h (4)
+Body size: 72Ah (1834)
+Type: 19h

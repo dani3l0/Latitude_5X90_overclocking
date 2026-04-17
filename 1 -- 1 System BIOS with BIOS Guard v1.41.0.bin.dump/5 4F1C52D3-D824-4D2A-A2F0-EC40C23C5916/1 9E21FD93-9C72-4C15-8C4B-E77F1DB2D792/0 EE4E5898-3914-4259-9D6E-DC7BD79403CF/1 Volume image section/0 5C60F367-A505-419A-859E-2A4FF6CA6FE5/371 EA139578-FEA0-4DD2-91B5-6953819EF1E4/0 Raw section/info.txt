@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: 18h
+Full size: A73Ch (42812)
+Header size: 4h (4)
+Body size: A738h (42808)
+Type: 19h

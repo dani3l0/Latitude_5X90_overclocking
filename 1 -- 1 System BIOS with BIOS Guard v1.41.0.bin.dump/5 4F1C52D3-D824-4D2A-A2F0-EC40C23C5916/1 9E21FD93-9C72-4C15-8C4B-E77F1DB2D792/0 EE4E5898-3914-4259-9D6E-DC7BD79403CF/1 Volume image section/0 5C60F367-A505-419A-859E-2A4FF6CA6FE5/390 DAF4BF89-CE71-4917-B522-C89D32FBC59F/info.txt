@@ -1,0 +1,12 @@
+Type: File
+Subtype: Freeform
+Offset: 8FB6C0h
+Full size: 1B49h (6985)
+Header size: 18h (24)
+Body size: 1B31h (6961)
+File GUID: DAF4BF89-CE71-4917-B522-C89D32FBC59F
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: 18h, valid
+Data checksum: AAh, valid

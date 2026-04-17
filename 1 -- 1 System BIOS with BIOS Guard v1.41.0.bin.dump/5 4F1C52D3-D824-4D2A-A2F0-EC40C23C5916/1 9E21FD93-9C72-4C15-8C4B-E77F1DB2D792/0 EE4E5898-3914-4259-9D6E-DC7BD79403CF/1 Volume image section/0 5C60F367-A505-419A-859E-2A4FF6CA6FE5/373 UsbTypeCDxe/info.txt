@@ -1,0 +1,13 @@
+Type: File
+Subtype: DXE driver
+Text: UsbTypeCDxe
+Offset: 8BB908h
+Full size: 1A9Ah (6810)
+Header size: 18h (24)
+Body size: 1A82h (6786)
+File GUID: 15B985C5-7103-4F35-B59D-2235FC5F3FFE
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: F4h, valid
+Data checksum: AAh, valid

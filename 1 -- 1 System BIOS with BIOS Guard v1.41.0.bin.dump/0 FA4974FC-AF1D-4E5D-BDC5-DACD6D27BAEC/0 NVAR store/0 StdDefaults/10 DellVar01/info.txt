@@ -1,0 +1,13 @@
+Type: NVAR entry
+Subtype: Full
+Text: DellVar01
+Base: 175Bh
+Header address: FF79175Bh
+Data address: FF791770h
+Offset: 16CBh
+Full size: 16h (22)
+Header size: 15h (21)
+Body size: 1h (1)
+Variable GUID: E224EAA0-4358-6AC8-3CCE-DAA44E54F638
+GUID index: 8
+Attributes: 83h (Runtime, AsciiName, Valid)

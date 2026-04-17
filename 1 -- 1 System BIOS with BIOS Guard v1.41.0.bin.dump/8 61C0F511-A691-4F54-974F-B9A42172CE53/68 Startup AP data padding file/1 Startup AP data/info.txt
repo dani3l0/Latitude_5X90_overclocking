@@ -1,0 +1,8 @@
+Type: Startup AP data
+Subtype: X86 128K
+Base: 86B000h
+Address: FFFFB000h
+Offset: 3280h
+Full size: FE8h (4072)
+Body size: FE8h (4072)
+

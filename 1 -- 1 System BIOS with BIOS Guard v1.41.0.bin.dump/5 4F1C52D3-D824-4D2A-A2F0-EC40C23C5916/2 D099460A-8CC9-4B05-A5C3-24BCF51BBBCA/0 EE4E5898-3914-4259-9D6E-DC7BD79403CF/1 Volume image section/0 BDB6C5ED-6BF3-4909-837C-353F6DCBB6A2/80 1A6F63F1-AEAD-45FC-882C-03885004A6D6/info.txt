@@ -1,0 +1,12 @@
+Type: File
+Subtype: SMM module
+Offset: 406A48h
+Full size: 4FA0h (20384)
+Header size: 18h (24)
+Body size: 4F88h (20360)
+File GUID: 1A6F63F1-AEAD-45FC-882C-03885004A6D6
+Type: 0Ah
+Attributes: 00h
+State: F8h
+Header checksum: 7Fh, valid
+Data checksum: AAh, valid

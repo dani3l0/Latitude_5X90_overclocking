@@ -1,0 +1,12 @@
+Type: File
+Subtype: DXE driver
+Offset: 50DEB8h
+Full size: 723h (1827)
+Header size: 18h (24)
+Body size: 70Bh (1803)
+File GUID: 58CDC779-DC8C-491B-BAC3-F86E06D1865F
+Type: 07h
+Attributes: 00h
+State: F8h
+Header checksum: FFh, valid
+Data checksum: AAh, valid

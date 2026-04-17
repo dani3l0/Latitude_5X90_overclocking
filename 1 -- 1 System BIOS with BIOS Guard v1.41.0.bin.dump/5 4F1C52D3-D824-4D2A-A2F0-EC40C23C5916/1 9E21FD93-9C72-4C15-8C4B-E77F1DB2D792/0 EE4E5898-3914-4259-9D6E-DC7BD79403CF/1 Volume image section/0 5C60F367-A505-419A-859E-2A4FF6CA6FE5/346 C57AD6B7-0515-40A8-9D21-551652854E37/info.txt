@@ -1,0 +1,12 @@
+Type: File
+Subtype: Application
+Offset: 725B90h
+Full size: BC42Ah (771114)
+Header size: 18h (24)
+Body size: BC412h (771090)
+File GUID: C57AD6B7-0515-40A8-9D21-551652854E37
+Type: 09h
+Attributes: 00h
+State: F8h
+Header checksum: ABh, valid
+Data checksum: AAh, valid

@@ -1,0 +1,15 @@
+Type: File
+Subtype: Freeform
+Base: 7ED000h
+Header address: FFF7D000h
+Data address: FFF7D018h
+Offset: 7D000h
+Full size: B4h (180)
+Header size: 18h (24)
+Body size: 9Ch (156)
+File GUID: 3FD1D3A2-99F7-420B-BC69-8BB1D492A332
+Type: 02h
+Attributes: 00h
+State: F8h
+Header checksum: 4Ch, valid
+Data checksum: AAh, valid

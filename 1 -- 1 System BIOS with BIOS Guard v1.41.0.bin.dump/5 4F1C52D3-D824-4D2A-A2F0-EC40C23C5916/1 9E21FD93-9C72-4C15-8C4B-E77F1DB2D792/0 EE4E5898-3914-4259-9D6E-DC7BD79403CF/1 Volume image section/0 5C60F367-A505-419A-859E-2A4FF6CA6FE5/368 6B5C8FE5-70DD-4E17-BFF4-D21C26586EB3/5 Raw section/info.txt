@@ -1,0 +1,7 @@
+Type: Section
+Subtype: Raw
+Offset: DD64h
+Full size: 5DEEh (24046)
+Header size: 4h (4)
+Body size: 5DEAh (24042)
+Type: 19h
